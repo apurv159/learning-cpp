@@ -26,7 +26,7 @@ int main()
             std::cout << "You Fail!!!!";
         break;
         default :
-            std::cout << "Please use Greades between (A-F)";
+            std::cout << "Please use Greades between (A-F)"; 
 
     }
     return 0 ;
