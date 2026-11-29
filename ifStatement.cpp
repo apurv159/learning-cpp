@@ -3,7 +3,7 @@
 int main ()
 {
         // if statements
-
+        //order of if statement matter it go scearching from top to bottom
         int age;
 
         std::cout << "Enter your age : "<<'\n';
